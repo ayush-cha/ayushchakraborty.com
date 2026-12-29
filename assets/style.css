@@ -24,3 +24,28 @@ footer{border-top:1px solid var(--line);padding:38px 0 52px;color:var(--muted);f
 .author-links{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:flex-end}
 .author-links a{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.82rem;text-decoration:none;border-bottom:1px solid #adb2b8;padding-bottom:2px;white-space:nowrap}
 @media(max-width:760px){.author-card{flex-direction:column}.author-links{justify-content:flex-start}}
+
+[hidden]{display:none!important}
+.portfolio-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:24px 0}
+.portfolio-pair h3{margin:14px 0}
+.portfolio-pair summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+[data-model] label,.filter{display:block;margin:14px 0;font:1rem/1.6 system-ui;color:var(--accent)}
+[data-model] input,select,dialog input{font:inherit;background:var(--surface);color:inherit;border:1px solid var(--line);padding:8px;max-width:100%}
+[data-model] input{display:block;width:100%;accent-color:var(--accent);padding:6px 0}
+[data-model] span{float:right}
+[data-model] output{display:block;padding:18px;background:var(--soft);font-size:1.24rem;margin:22px 0;font-variant-numeric:tabular-nums}
+[data-model] button,dialog button,.search-key{cursor:pointer;font:inherit;color:inherit}
+.search-key,dialog button{background:transparent;border:1px solid var(--line);padding:5px 9px}
+dialog{width:min(500px,92vw);border:1px solid var(--line);padding:24px;color:inherit;background:var(--bg)}
+dialog::backdrop{background:#17233366}
+dialog input{width:100%;margin:14px 0}
+dialog a{display:block;padding:7px}
+dialog a:focus,dialog a:hover{background:var(--soft)}
+dialog button{float:right}
+main>.work-links{padding:32px 0}
+@media(min-width:761px) and (max-width:1150px){.nav-links{gap:12px}.nav-links a,.search-key{font-size:1rem}.brand-name{display:none}.nav{gap:10px}}
+@media(max-width:760px){.portfolio-pair{grid-template-columns:1fr}.portfolio-pair .card{padding:22px}.search-key{text-align:left}.nav-links.open{max-height:75vh;overflow:auto}}
+.hero-grid>*{min-width:0}
+.hero-image img{height:auto}
+.hero .actions .button{flex:0 1 auto}
+@media(max-width:760px){.hero h1{font-size:clamp(2rem,8.6vw,2.45rem)}.hero .actions .button{padding:11px 14px}}
